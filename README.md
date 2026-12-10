@@ -70,4 +70,4 @@
 ## Методика и ИИ-агенты
 
 * **[Методика борьбы и хронология кейса](methodology/Методика_борьбы_и_хронология_кейса.md)** — как применить наш алгоритм в вашем городе.
-* **[AGENTS.md](AGENTS.md)** и **[.agents/skills/sim-legal-campaign/SKILL.md](.agents/skills/sim-legal-campaign/SKILL.md)** — инструкции и портативный скилл для ИИ-агентов (Claude Code, Cursor, Windsurf, Gemini), позволяющий автоматически сгенерировать юридически выверенное обращение по вашему городу и улице за 10 секунд.
+* **[AGENTS.md](AGENTS.md)** и **[.agents/skills/sim-legal-campaign/SKILL.md](.agents/skills/sim-legal-campaign/SKILL.md)** — инструкции и портативный скилл для ИИ-агентов (Claude Code, Cursor, Windsurf, Gemini), позволяющий автоматически сгенерировать юридически выверенное обращение по вашему городу и улицед.
