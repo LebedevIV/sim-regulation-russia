@@ -1,0 +1,27 @@
+name: Auto-Sync to GitVerse
+
+on:
+  push:
+    branches:
+      - "**"
+    tags:
+      - "**"
+  workflow_dispatch:
+
+jobs:
+  mirror-to-gitverse:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout full Git history from GitHub
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Push all branches and tags to GitVerse
+        env:
+          GITVERSE_TOKEN: ${{ secrets.GITVERSE_TOKEN }}
+        run: |
+          REPO_NAME="${GITHUB_REPOSITORY#*/}"
+          GITVERSE_URL="https://igor_lebedev:${GITVERSE_TOKEN}@gitverse.ru/igor_lebedev/${REPO_NAME}.git"
+          git push --force "${GITVERSE_URL}" --all
+          git push --force "${GITVERSE_URL}" --tags
